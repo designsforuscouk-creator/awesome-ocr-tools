@@ -31,6 +31,11 @@ text from images online.
 - Free multilingual OCR
 - 🔗 i2ocr.com
 
+### 7. ReadHandwriting
+- Batch 10–100 handwritten pages & scanned PDFs to one editable Word (.docx) with `[unclear]` side-by-side proofreading
+- Freemium: 1 free page/day no signup (incl. `.docx` export) + $9.90 one-time 100 non-expiring page credits (no subscription)
+- 🔗 https://readhandwriting.com/
+
 ## 📌 Use Cases
 - Extract text from screenshots
 - Convert scanned PDFs to text
